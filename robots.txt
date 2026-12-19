@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://botalab-germany.vercel.app/sitemap.xml
